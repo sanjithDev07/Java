@@ -1,4 +1,4 @@
-package Arrays;
+package Hashing;
 import java.util.*;
 public class Count_Pairs{
 
