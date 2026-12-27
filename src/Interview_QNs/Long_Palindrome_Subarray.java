@@ -10,6 +10,7 @@ public class Long_Palindrome_Subarray {
             {
                 left--;
                 right++;
+
             }
             return str.substring(left+1,right);
         }
