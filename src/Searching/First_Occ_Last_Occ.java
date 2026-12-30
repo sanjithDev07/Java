@@ -2,10 +2,6 @@ package Searching;
 
 import java.util.Arrays;
 public class First_Occ_Last_Occ {
-
-
-
-
         public int fun1(int[] nums, int target) {
             int res = -1, low = 0, high = nums.length - 1;
             while (low <= high) {
