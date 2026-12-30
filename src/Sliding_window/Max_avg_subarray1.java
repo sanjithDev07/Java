@@ -7,11 +7,8 @@ public class Max_avg_subarray1 {
                 sum += nums[i];
             }
             int maxSum = sum;
-            // Sliding window
             for (int i = k; i < nums.length; i++) {
-                // Remove outgoing element
                 sum -= nums[i - k];
-                // Add incoming element
                 sum += nums[i];
                 maxSum = Math.max(maxSum, sum);
             }
