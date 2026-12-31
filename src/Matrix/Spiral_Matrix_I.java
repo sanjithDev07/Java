@@ -8,7 +8,7 @@ Output: [1,2,3,6,9,8,7,4,5]
  */
 package Matrix;
 import java.util.*;
-public class Spiral_Matrix {
+public class Spiral_Matrix_I {
 
         public static void main(String[] args) {
             Scanner sc = new Scanner(System.in);
