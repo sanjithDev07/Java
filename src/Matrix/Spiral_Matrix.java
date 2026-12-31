@@ -19,29 +19,21 @@ public class Spiral_Matrix {
             int top = 0;
             int bottom = N-1;
             while(left<=right && top<=bottom) {
-                for(int i=left; i<=right; i++) {
+                for(int i=left; i<=right; i++)
                     System.out.print(mat[top][i]+" ");
-                }
                 top++;
-                for(int i = top; i<=bottom; i++) {
+                for(int i = top; i<=bottom; i++)
                     System.out.print(mat[i][right]+" ");
-                }
                 right--;
                 if(top<=bottom) {
-                    for(int i = right;left<=i; i--) {
+                    for(int i = right;left<=i; i--)
                         System.out.print(mat[bottom][i]+" ");
-
-                    }
                     bottom--;
                 }
-
                 if(left<=right) {
-
-                    for(int i = bottom; top<=i; i--) {
+                    for(int i = bottom; top<=i; i--)
                         System.out.print(mat[i][left]+" ");
-                    }
                     left++;
-
                 }
             }
 
