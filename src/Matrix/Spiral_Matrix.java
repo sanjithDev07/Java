@@ -28,10 +28,8 @@ public class Spiral_Matrix {
                 }
                 right--;
                 if(top<=bottom) {
-                    for(int i = right;left<=i; i--) {
+                    for(int i = right;left<=i; i--) 
                         System.out.print(mat[bottom][i]+" ");
-
-                    }
                     bottom--;
                 }
 
