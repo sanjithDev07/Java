@@ -10,14 +10,16 @@ public class RotationUsingList {
             int n;
             System.out.println("Enter no of elements:");
             n=sc.nextInt();
+            int result[] =  new int[n];
             for(int i=0;i<n;i++)
             {
                 int num=sc.nextInt();
                 arr.add(num);
             }
-            System.out.println(arr);
+
             arr.add(arr.remove(0));
             System.out.println(arr);
+
         }
     }
 
