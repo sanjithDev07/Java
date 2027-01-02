@@ -22,10 +22,14 @@ public class MergeTwoSortedArrays {
             {
                 if(arr1[i]<arr2[j])
                 {
-                    res[k++] = arr1[i++];
+                    res[k] = arr1[i];
+                    k++;
+                    i++;
                 }
                 else{
-                    res[k++] = arr2[j++];
+                    res[k] = arr2[j];
+                    k++;
+                    j++;
                 }
             }
             while(i<n1)
