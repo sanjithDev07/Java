@@ -9,7 +9,7 @@ public class Rotation {
                 System.out.print(arr[i]+" ");
             }
             System.out.println(" ");
-            int rot=3;
+            int rot=5;
             rot=rot%n;
             while(rot!=0)
             {
