@@ -1,8 +1,6 @@
 package List;
 import java.util.*;
-public class UPdateList {
-
-
+public class UpdateList {
         public static void main(String[] args) {
             List<Integer> arr= new ArrayList<>();
             Scanner sc= new Scanner(System.in);
